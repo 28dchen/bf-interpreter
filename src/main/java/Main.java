@@ -5,12 +5,9 @@ public class Main {
     // "kick off" your program, that's fine too.
     public static void main(String[] args) {
         // test code for memorytape
-        MemoryTape tape = new MemoryTape(10);
-        tape.right();
-        tape.decrement();
-        System.out.println(tape.getValue());
-        tape.left();
-        tape.visualizer();
+        BrainfuckInterpreter interpreter = new BrainfuckInterpreter(30000);
+        String code = BrainfuckPrograms.helloWorld;
+        interpreter.run(code);
     }
 
 }
