@@ -1,6 +1,7 @@
 import java.util.HashMap;
 import java.util.Map;
 import java.util.Stack;
+import java.util.Scanner;
 
 public class BrainfuckInterpreter {
     private MemoryTape tape;
@@ -63,8 +64,12 @@ public class BrainfuckInterpreter {
     }
     // read input value
     private int readInput(){
-        if(inputPointer < input.length()){
-            return input.charAt(pointer++);
+        Scanner scanner = new Scanner(System.in);
+        System.out.println();
+        System.out.print(">>>");
+        String theinput = scanner.nextLine();
+        if(!theinput.isEmpty()){
+            return theinput.charAt(0);
         }
         return 0;
     }
