@@ -6,7 +6,7 @@ run:
 clean:
 	./gradlew clean
 
-test:
-	./gradlew clean test
+Playground:
+	./gradlew clean Playground
 
-tests: test
+tests: Playground

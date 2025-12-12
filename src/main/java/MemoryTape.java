@@ -6,6 +6,7 @@ public class MemoryTape {
     private ArrayList<Integer> tape;
     private int pointer;
     public MemoryTape(int size){
+
         tape = new ArrayList<>(Collections.nCopies(size, 0));
         pointer = 0;
     }
